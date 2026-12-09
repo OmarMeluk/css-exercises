@@ -7,6 +7,7 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 8px;
 }
 
 .title,
@@ -15,6 +16,28 @@ body {
   background: dodgerblue;
 }
 
+.title {
+  font-size: 16px;
+  padding: 4px;
+  margin-bottom: 8px;
+}
+
+.content {
+  padding-top: 16px;
+  padding-right: 6px;
+  padding-left: 6px;
+  padding-bottom: 16px;
+  margin-bottom: 8px;
+}
+
 button {
   background: white;
+  padding: 8px;
+  margin: 0px auto;
+  display: block;
+}
+
+.button-container {
+  text-align: center;
+  padding: 4px;
 }
