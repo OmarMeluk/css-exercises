@@ -1,1 +1,16 @@
-/* Add CSS Styling */
+.odd {
+    background-color: rgb(226, 68, 78);
+    font-family: verdana, "DejaVu sans", sans-serif;
+}
+#no2 {
+    color: blue;
+    font-size: 36px;
+}
+#no3 {
+    font-size: 24px;
+}
+#no4 {
+    background-color: rgb(98, 240, 98);
+    font-size: 24px;
+    font-weight: bold;
+}
